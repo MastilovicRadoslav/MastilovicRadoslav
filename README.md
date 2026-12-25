@@ -1,179 +1,54 @@
-<h1 align="center">Hi, I'm Radoslav Mastilović</h1>
+# Radoslav Mastilović
 
-<h3 align="center">Full-Stack & AI Engineer, founder of LaunchAI, PhD candidate at FTN Novi Sad</h3>
+Full-stack and AI engineer from Novi Sad, Serbia. I work at Altitude IT, run my own company LaunchAI, and I'm a PhD candidate at the Faculty of Technical Sciences in Novi Sad.
 
-<p align="center">
-  <a href="https://github.com/MastilovicRadoslav">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4338CA&center=true&vCenter=true&width=620&lines=Full-stack+and+AI+engineer;Go%2C+Python%2C+React%2C+AWS;PhD+candidate+at+FTN+Novi+Sad" alt="Typing SVG" />
-  </a>
-</p>
+## What I work on
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/radoslav-mastilović-1022a020b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mastilovicradoslav@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=MastilovicRadoslav&label=Profile%20views&color=4338CA&style=for-the-badge" alt="Profile views" />
-</p>
+Most of my time goes into a few larger applications, web and mobile. I work on all of it, from the database and the backend to the web and the phone app. Some of it is connected to my PhD research in applied AI, which I do with my mentor.
 
----
+All the big stuff is private, so you won't find it here :) If you want to know what I have built and what I'm working on now, send me a private message.
 
-## About me
+## Experience
 
-I'm a full-stack and AI engineer from Novi Sad, and a PhD candidate in Computing and Automation at the Faculty of Technical Sciences, University of Novi Sad. My research is in applied AI.
+- Full-Stack & AI Engineer, Altitude IT, Nov 2025 - present
+- Founder, LaunchAI, Jun 2026 - present. My own company for software and AI.
+- Internship, Schneider Electric, Oct 2024 - Dec 2024. I worked on a system for [managing distributed energy resources](https://github.com/MastilovicRadoslav/Management_of_distributed_energy_resources-DER).
 
-In June 2026 I started LaunchAI, my own company for software and AI.
+## Education
 
-- PhD, Computing and Automation, FTN Novi Sad, Nov 2025 - Dec 2028 (in progress)
-- MSc, Applied Software Engineering, FTN Novi Sad, average grade 9.63
-- BSc, Applied Software Engineering, FTN Novi Sad, average grade 8.95
+Everything at the Faculty of Technical Sciences, University of Novi Sad.
 
----
+- PhD, Computing and Automation, Nov 2025 - present. Research in applied AI.
+- MSc, Applied Software Engineering, 2024 - 2025, average grade 9.63
+- BSc, Applied Software Engineering, 2020 - 2024, average grade 8.95
 
-## What I'm working on
+## Technologies
 
-Two larger applications, from the database to the release:
+| | |
+|---|---|
+| Languages | Go, Python, TypeScript, JavaScript, C#, SQL |
+| Backend | Gin, GORM, .NET, WCF, Django, Node.js, REST APIs |
+| Web | React, Vite, Tailwind CSS, MUI, Bootstrap |
+| Mobile | React Native, Expo, Kotlin, Swift |
+| Databases | PostgreSQL, SQL Server, MySQL, Redis |
+| Cloud and tools | AWS, Lambda, Docker, GitHub Actions, Git, Postman |
+| AI | AI agents, LLMs, Amazon Bedrock, PyTorch |
 
-- A full-stack product in Go, PostgreSQL and React, with a mobile app in React Native.
-- An application in Python on AWS that uses AI agents. It is connected to my PhD research.
+## Projects from my studies
 
----
+- [CRUIS_Auto_Grader](https://github.com/MastilovicRadoslav/CRUIS_Auto_Grader) - grades student work with the help of an LLM. .NET microservices on Service Fabric, MongoDB and React.
+- [ISIS](https://github.com/MastilovicRadoslav/ISIS) - forecasts electricity consumption for the next 7 days. LSTM model in PyTorch, Flask and React.
+- [IBUIS_2024-25](https://github.com/MastilovicRadoslav/IBUIS_2024-25) - SCADA simulation of a smart parking lot with MQTT, including attack tests. Python and Flask.
+- [Primena_veb_programiranja_UIS](https://github.com/MastilovicRadoslav/Primena_veb_programiranja_UIS) and [Web_programiranje](https://github.com/MastilovicRadoslav/Web_programiranje) - web apps from two courses at the faculty.
 
-## Tech stack
+The rest is in [repositories](https://github.com/MastilovicRadoslav?tab=repositories).
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+## GitHub
 
-### Backend & databases
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
-
-### Frontend & mobile
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-### Cloud, DevOps & tools
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</p>
-
-### AI / Agents
-<p>
-  <img src="https://img.shields.io/badge/AI_Agents-4338CA?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-1F3A5F?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Generative_AI-0E7C7B?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Applied_AI_Research-BE123C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-</p>
-
----
-
-## GitHub stats
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="180" />
-  <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MastilovicRadoslav&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MastilovicRadoslav&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
-
----
-
-## Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
-
----
-
-## Featured projects
-
-<p align="center">
-  <a href="https://github.com/MastilovicRadoslav/CRUIS_Auto_Grader">
-    <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/pin-CRUIS_Auto_Grader.svg" alt="CRUIS Auto Grader" />
-  </a>
-  <a href="https://github.com/MastilovicRadoslav/Primena_veb_programiranja_UIS">
-    <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/pin-Primena_veb_programiranja_UIS.svg" alt="Primena veb programiranja UIS" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MastilovicRadoslav/ISIS">
-    <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/pin-ISIS.svg" alt="ISIS" />
-  </a>
-  <a href="https://github.com/MastilovicRadoslav/Web_programiranje">
-    <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/output/pin-Web_programiranje.svg" alt="Web programiranje" />
-  </a>
-</p>
-
----
+<img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Most used languages in commits" height="170" /> <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="Languages by repository" height="170" />
 
 ## Contact
 
-If you want to talk about AI, a project or my research, send me a message.
+[LinkedIn](https://www.linkedin.com/in/radoslav-mastilovi%C4%87-1022a020b/) | [mastilovicradoslav@gmail.com](mailto:mastilovicradoslav@gmail.com) | [ORCID](https://orcid.org/0009-0002-2268-2615) | [Instagram](https://instagram.com/mastilovic__) | [X](https://x.com/Cole0201Cole) | [YouTube](https://www.youtube.com/channel/UC9y5MM4qEEf1jYrbWQ_RITQ)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/radoslav-mastilović-1022a020b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mastilovicradoslav@gmail.com">
-    <img src="https://img.shields.io/badge/mastilovicradoslav%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/MastilovicRadoslav">
-    <img src="https://img.shields.io/badge/MastilovicRadoslav-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/mastilovic__">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://x.com/Cole0201Cole">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-  </a>
-  <a href="https://www.youtube.com/channel/UC9y5MM4qEEf1jYrbWQ_RITQ">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://orcid.org/0009-0002-2268-2615">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
-  </a>
-  <a href="https://skyline.github.com/MastilovicRadoslav">
-    <img src="https://img.shields.io/badge/GitHub%20Skyline-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Skyline 3D" />
-  </a>
-</p>
+I speak Serbian and English.
