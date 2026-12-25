@@ -1,10 +1,10 @@
-<h1 align="center">Hi 👋, I'm Radoslav Mastilović</h1>
+<h1 align="center">Hi, I'm Radoslav Mastilović</h1>
 
-<h3 align="center">Founder @ LaunchAI · AI Engineer · Full-Stack Engineer · PhD Candidate</h3>
+<h3 align="center">Full-Stack & AI Engineer, founder of LaunchAI, PhD candidate at FTN Novi Sad</h3>
 
 <p align="center">
   <a href="https://github.com/MastilovicRadoslav">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4338CA&center=true&vCenter=true&width=620&lines=Building+AI+products+end-to-end;Go+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+AWS;AI+agents+%26+applied+AI+research;PhD+research+meets+production" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=4338CA&center=true&vCenter=true&width=620&lines=Full-stack+and+AI+engineer;Go%2C+Python%2C+React%2C+AWS;PhD+candidate+at+FTN+Novi+Sad" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,30 +20,28 @@
 
 ---
 
-## 🚀 About me
+## About me
 
-I'm a Novi Sad-based AI engineer, full-stack developer, and PhD candidate in **Computing and Automation** at the Faculty of Technical Sciences, University of Novi Sad.
+I'm a full-stack and AI engineer from Novi Sad, and a PhD candidate in Computing and Automation at the Faculty of Technical Sciences, University of Novi Sad. My research is in applied AI.
 
-In **June 2026** I founded **LaunchAI**, my own sole proprietorship in computer programming, focused on building AI products end-to-end.
+In June 2026 I started LaunchAI, my own company for software and AI.
 
-- 🎓 **Bachelor's GPA:** 8.95 / 10 — Applied Software Engineering, FTN Novi Sad
-- 🎓 **Master's GPA:** 9.63 / 10 — Applied Software Engineering, FTN Novi Sad
-- 🧪 **PhD:** Computing and Automation, Nov 2025 – Dec 2028 (in progress)
-- 🏢 **Company:** LaunchAI (sole proprietorship, est. Jun 2026)
-- 📍 **Based in:** Novi Sad, Serbia
+- PhD, Computing and Automation, FTN Novi Sad, Nov 2025 - Dec 2028 (in progress)
+- MSc, Applied Software Engineering, FTN Novi Sad, average grade 9.63
+- BSc, Applied Software Engineering, FTN Novi Sad, average grade 8.95
 
 ---
 
-## 💼 Currently building
+## What I'm working on
 
-Through LaunchAI I lead two large production applications, owning every layer — data model, backend, frontend, mobile and release:
+Two larger applications, from the database to the release:
 
-- 🛠️ A full-stack product on **Go (Golang) + PostgreSQL + React**, with a companion **React Native** mobile app.
-- 🤖 An AI-powered application built in **Python** on a **serverless AWS** cloud architecture, where I work extensively with **AI agents** and applied AI — directly tied to my doctoral research.
+- A full-stack product in Go, PostgreSQL and React, with a mobile app in React Native.
+- An application in Python on AWS that uses AI agents. It is connected to my PhD research.
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 ### Languages
 <p>
@@ -98,7 +96,7 @@ Through LaunchAI I lead two large production applications, owning every layer �
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MastilovicRadoslav/MastilovicRadoslav/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="180" />
@@ -115,7 +113,7 @@ Through LaunchAI I lead two large production applications, owning every layer �
 
 ---
 
-## 🐍 Contribution snake
+## Contribution snake
 
 <p align="center">
   <picture>
@@ -127,7 +125,7 @@ Through LaunchAI I lead two large production applications, owning every layer �
 
 ---
 
-## 🌟 Featured projects
+## Featured projects
 
 <p align="center">
   <a href="https://github.com/MastilovicRadoslav/CRUIS_Auto_Grader">
@@ -149,9 +147,9 @@ Through LaunchAI I lead two large production applications, owning every layer �
 
 ---
 
-## 🤝 Let's connect
+## Contact
 
-If you'd like to talk about **AI agents**, **full-stack product work**, or **doctoral research applied to industry** — I'm always open to a conversation.
+If you want to talk about AI, a project or my research, send me a message.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/radoslav-mastilović-1022a020b/">
@@ -178,10 +176,4 @@ If you'd like to talk about **AI agents**, **full-stack product work**, or **doc
   <a href="https://skyline.github.com/MastilovicRadoslav">
     <img src="https://img.shields.io/badge/GitHub%20Skyline-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Skyline 3D" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Operate at the intersection of research and engineering — experiment, measure, then ship results into live projects."</i>
 </p>
